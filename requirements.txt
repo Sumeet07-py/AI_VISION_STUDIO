@@ -1,0 +1,10 @@
+opencv-python-headless
+torch
+torchvision
+transformers
+pillow
+numpy
+timm
+ftfy
+streamlit
+streamlit-image-comparison
